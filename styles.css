@@ -1,0 +1,136 @@
+/* Global design variables */
+
+:root {
+    --primary: #122b36;
+    --accent: #247d64;
+    --background: #f4f7f6;
+    --surface: #ffffff;
+    --text: #334155;
+    --muted: #64748b;
+    --border: #dce5e1;
+    --max-width: 1200px;
+}
+
+/* Global reset */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    color: var(--primary);
+    line-height: 1.2;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+a {
+    text-decoration: none;
+}
+
+section {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 70px 24px;
+}
+/* Navigation */
+
+header {
+    background-color: var(--primary);
+}
+
+nav {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 20px 24px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #8dd5b9;
+}
+/* Hero section */
+
+#hero {
+    max-width: none;
+    background-color: var(--primary);
+    color: white;
+    padding: 110px 24px;
+    text-align: center;
+}
+
+#hero h1 {
+    color: white;
+    font-size: clamp(36px, 5vw, 64px);
+    max-width: 850px;
+    margin: 20px auto;
+}
+
+#hero p {
+    max-width: 700px;
+    margin: 0 auto 24px;
+    color: #d3e5e2;
+}
+
+#hero p:first-child {
+    color: #8dd5b9;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Reusable buttons */
+
+.button {
+    display: inline-block;
+    background-color: var(--accent);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    margin: 8px 4px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.button:hover {
+    background-color: #195b49;
+}
