@@ -154,7 +154,7 @@ section h2 {
 
 .about-content {
     max-width: 900px;
-    margin: 0 auto;
+    margin: 0 0 24px;
 }
 
 .about-content p:not(.section-label) {
