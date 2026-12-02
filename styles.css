@@ -270,3 +270,120 @@ section h2 {
         padding: 24px;
     }
 }
+
+/* Case study grid */
+
+.project-grid {
+    display: grid;
+    gap: 28px;
+}
+
+/* Case study card */
+
+.project-card {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Case study image */
+
+.project-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--background);
+    padding: 16px;
+}
+
+.project-image img {
+    width: 100%;
+    max-height: 320px;
+    object-fit: contain;
+}
+
+/* Case study content */
+
+.project-content {
+    padding: 32px;
+}
+
+.project-content h3 {
+    font-size: 26px;
+    margin-bottom: 16px;
+}
+
+.project-category {
+    color: var(--accent);
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Technology tags */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.project-tags span {
+    background-color: var(--background);
+    color: var(--accent);
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+/* Project links */
+
+.project-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.project-links .button {
+    margin: 0;
+}
+
+.repository-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.repository-link:hover {
+    color: var(--accent);
+}
+
+/* Mobile case study layout */
+
+@media (max-width: 768px) {
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+
+    .project-content {
+        padding: 24px;
+    }
+
+    .project-image img {
+        max-height: 260px;
+    }
+}
