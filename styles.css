@@ -230,3 +230,11 @@ section h2 {
     stroke-width: 1.5;
     margin-bottom: 20px;
 }
+
+/* Overview grid */
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
