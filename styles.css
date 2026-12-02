@@ -238,3 +238,29 @@ section h2 {
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
 }
+
+/* Overview card */
+    
+.overview-card h3 {
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+.overview-card ul {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    padding-left: 20px;
+    color: var(--muted);
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+    .overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .overview-card {
+        padding: 24px;
+    }
+}
