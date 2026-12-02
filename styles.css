@@ -61,7 +61,7 @@ nav {
 
     display: flex;
     justify-content: space-between;
-    align-items: left;
+    align-items: center;
     flex-wrap: wrap;
     gap: 16px;
 }
