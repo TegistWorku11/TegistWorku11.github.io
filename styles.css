@@ -94,7 +94,7 @@ nav {
     background-color: var(--primary);
     color: white;
     padding: 110px 24px;
-    text-align: center;
+    text-align: left;
 }
 
 #hero h1 {
