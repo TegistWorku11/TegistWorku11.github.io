@@ -430,7 +430,7 @@ section h2 {
     margin-bottom: 24px;
 }
 
-.technical-tags {
+.technical-tags span {
     background-color: var(--background);
     color: var(--accent);
     padding: 5px 12px;
@@ -449,7 +449,7 @@ section h2 {
 
 #contact h2 {
     color: white;
-    font-size: x-large;
+    font-size: clamp(36px, 5vw, 64px);
     max-width: 850px;
     margin: 20px 0;
 }
