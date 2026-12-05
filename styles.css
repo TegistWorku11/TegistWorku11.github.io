@@ -388,7 +388,7 @@ section h2 {
     }
 }
 
-/* Experience grid*/
+/* Experience grid */
 
 .experience-grid {
     display: grid;
@@ -396,7 +396,7 @@ section h2 {
     gap: 24px;
 }
 
-/* Experience card*/
+/* Experience card */
 .experience-card h3 {
     font-size: 18px;
     margin-bottom: 14px;
@@ -419,4 +419,43 @@ section h2 {
     .experience-card {
         padding: 24px;
     }
+}
+
+/* Technical Expertise tags */
+
+.technical-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.technical-tags {
+    background-color: var(--background);
+    color: var(--accent);
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+/* Contact section */
+#contact {
+    max-width: none;
+    background-color: var(--primary);
+    color: white;
+    padding: 110px max(24px, calc((100% - var(--max-width)) / 2 + 24px));
+    text-align: left;
+}
+
+#contact h2 {
+    color: white;
+    font-size: x-large;
+    max-width: 850px;
+    margin: 20px 0;
+}
+
+#contact p {
+    max-width: 700px;
+    margin: 0 0 24px;
+    color: #d3e5e2;
 }
