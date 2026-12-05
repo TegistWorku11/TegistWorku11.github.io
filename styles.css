@@ -387,3 +387,36 @@ section h2 {
         max-height: 260px;
     }
 }
+
+/* Experience grid*/
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 24px;
+}
+
+/* Experience card*/
+.experience-card h3 {
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+.experience-card ul {
+    border-top: 1px solid var(--border);
+    padding-top: 1ch;
+    padding-left: 20px;
+    color: var(--muted);
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-card {
+        padding: 24px;
+    }
+}
