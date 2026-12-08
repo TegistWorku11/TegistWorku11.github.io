@@ -476,14 +476,14 @@ section h3 {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-bottom: 24px;
 }
 
 .technical-tags span {
-    background-color: var(--background);
+    background-color: #e5ede9;
+    border: 1px solid #d0dfd7;
     color: var(--accent);
     padding: 5px 12px;
-    border-radius: 6px;
+    border-radius: 50px;
     font-size: 13px;
     font-weight: 500;
 }
