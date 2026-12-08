@@ -410,22 +410,77 @@ section h3 {
     display: flex;
     flex-direction: column;
     gap: 20px;
+    border-left: 2px solid #b5cdc2;
+    margin-left: 8px;
+    padding-left: 28px;
 }
 
 .experience-item {
     display: flex;
     align-items: flex-start;
     gap: 16px;
+    position: relative;
 }
 
 .experience-item h3 {
     font-size: 17px;
     margin-bottom: 4px;
+    color: var(--primary);
 }
 
 .experience-item p {
     font-size: 14px;
     color: var(--muted);
+    margin-bottom: 0;
+}
+
+/* Timeline dots */
+
+.experience-item::before {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background-color: var(--accent);
+    border: 3px solid var(--background);
+    border-radius: 50%;
+    box-sizing: content-box;
+    left: -38px;
+    top: 3px;
+}
+
+/* Position title */
+
+.experience-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 4px;
+}
+
+/* Employment dates */
+
+.experience-date {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.experience-date svg {
+    width: 14px;
+    height: 14px;
+    stroke-width: 1.5;
+}
+
+/* Responsibilities */
+
+.experience-item p:last-child {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--text);
     margin-bottom: 0;
 }
 
@@ -485,21 +540,27 @@ section h3 {
     max-width: none;
     background-color: var(--primary);
     color: white;
-    padding: 110px max(24px, calc((100% - var(--max-width)) / 2 + 24px));
+    padding: 40px max(24px, calc((100% - var(--max-width)) / 2 + 24px));
     text-align: left;
 }
 
 #contact h2 {
     color: white;
-    font-size: clamp(36px, 5vw, 64px);
-    max-width: 850px;
-    margin: 20px 0;
+    font-size: clamp(22px, 3vw, 28px);
+    margin-bottom: 0 0 12px;
 }
 
 #contact p {
     max-width: 700px;
-    margin: 0 0 24px;
+    font-size: 15px;
+    margin: 0;
     color: #d3e5e2;
+}
+
+#contact .button {
+    font-size: 14px;
+    padding: 8px 18px;
+    margin: 4px;
 }
 
 @media (max-width: 768px) {
@@ -520,7 +581,19 @@ section h3 {
         gap: 12px;
     }
 
-    .experience-item {
-        gap: 12px;
+    .experience-list {
+        gap: 24px;
+    }
+
+    .experience-item h3 {
+        gap: 18px;
+    }
+
+       .experience-title {
+        font-size: 15px;
+    }
+
+      #contact {
+        padding: 30px 20px;
     }
 }
