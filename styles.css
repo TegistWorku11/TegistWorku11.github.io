@@ -52,7 +52,7 @@ section {
 
 /* Section dividers */
 
-main > section:not(#hero):not(#overview) {
+main > section:not(#hero) {
     border-top: 1px solid var(--border);
 }
 
