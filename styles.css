@@ -404,37 +404,29 @@ section h3 {
     }
 }
 
-/* Experience grid */
+/* Experience list */
 
-.experience-grid {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
-    gap: 24px;
+.experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
-/* Experience card */
-.experience-card h3 {
-    font-size: 18px;
-    margin-bottom: 14px;
+.experience-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
 }
 
-.experience-card ul {
-    border-top: 1px solid var(--border);
-    padding-top: 1ch;
-    padding-left: 20px;
+.experience-item h3 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.experience-item p {
+    font-size: 14px;
     color: var(--muted);
-}
-
-/* Mobile layout */
-
-@media (max-width: 768px) {
-    .experience-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .experience-card {
-        padding: 24px;
-    }
+    margin-bottom: 0;
 }
 
 /* Education and certifications */
@@ -520,11 +512,15 @@ section h3 {
         padding: 70px 20px;
     }
 
-    .expertise-card {
+    .expertise-item {
         padding: 20px;
     }
 
     .education-item {
+        gap: 12px;
+    }
+
+    .experience-item {
         gap: 12px;
     }
 }
