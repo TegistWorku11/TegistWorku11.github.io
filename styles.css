@@ -27,6 +27,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: var(--background);
     color: var(--text);
+    font-size: 16px;
     line-height: 1.7;
 }
 
@@ -36,7 +37,7 @@ h1, h2, h3 {
 }
 
 p {
-    margin-bottom: 16px;
+    margin-bottom: 12px;
 }
 
 a {
@@ -46,7 +47,7 @@ a {
 section {
     max-width: var(--max-width);
     margin: 0 auto;
-    padding: 40px 24px;
+    padding: 30px 24px;
 }
 
 /* Section dividers */
@@ -145,29 +146,38 @@ nav {
 
 .section-label {
     color: var(--accent);
-    font-size: 13px;
+    font-size: 12px;
     font-weight: bold;
     text-transform: uppercase;
-    letter-spacing: 2px;
-    margin-bottom: 12px;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
 }
 
 section h2 {
-    font-size: clamp(28px, 3vw, 40px);
-    margin-bottom: 24px;
+    font-size: clamp(26px, 3vw, 32px);
+    margin-bottom: 16px;
+}
+
+section h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
 }
 
 /* About section */
 
 .about-content {
     max-width: 900px;
-    margin: 0 0 24px;
+    margin: 0;
 }
 
 .about-content p:not(.section-label) {
-    font-size: 17px;
-    line-height: 1.9;
+    font-size: 16px;
+    line-height: 1.75;
     color: var(--text);
+}
+
+.about-content p:last-child {
+    margin-bottom: 0;
 }
 /* Reusable section introduction */
 
@@ -175,13 +185,13 @@ section h2 {
     max-width: 750px;
     color: var(--muted);
     font-size: 17px;
-    margin-bottom: 32px;
+    margin-bottom: 24px;
 }
 
 .section-details {
     max-width: 750px;
     color: var(--muted);
-    font-size: 14px:
+    font-size: 14px;
 }
 
 /* Expertise grid */
@@ -189,7 +199,7 @@ section h2 {
 .expertise-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
+    gap: 20px;
 }
 
 /* Expertise cards */
@@ -199,21 +209,29 @@ section h2 {
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 32px;
-
     transition: transform 0.3s ease,
                 box-shadow 0.3s ease;
 }
 
 .expertise-card h3 {
-    font-size: 22px;
-    margin-bottom: 16px;
+    font-size: 20px;
+    margin-bottom: 12px;
 }
 
-.expertise-card ul {
-    border-top: 1px solid var(--border);
-    padding-top: 20px;
-    padding-left: 20px;
-    color: var(--muted);
+/* Expertise icons */
+
+.expertise-icon {
+    width: 32px;
+    height: 32px;
+    color: var(--accent);
+    stroke-width: 1.5;
+    margin-bottom: 12px;
+}
+
+/* Removes unnecessary spacing from end of section */
+
+.expertise-card p:last-child {
+    margin-bottom: 0;
 }
 
 /* Card hover effect */
@@ -233,15 +251,6 @@ section h2 {
     .expertise-card {
         padding: 24px;
     }
-}
-/* Expertise icons */
-
-.expertise-icon {
-    width: 40px;
-    height: 40px;
-    color: var(--accent);
-    stroke-width: 1.5;
-    margin-bottom: 20px;
 }
 
 /* Overview grid */
@@ -428,6 +437,39 @@ section h2 {
     }
 }
 
+/* Education and certifications */
+
+.education-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.education-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.education-icon {
+    width: 28px;
+    height: 28px;
+    color: var(--accent);
+    stroke-width: 1.5;
+    flex-shrink: 0;
+}
+
+.education-item h3 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.education-item p {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 0;
+}
+
 /* Technical Expertise tags */
 
 .technical-tags {
@@ -443,6 +485,7 @@ section h2 {
     padding: 5px 12px;
     border-radius: 6px;
     font-size: 13px;
+    font-weight: 500;
 }
 
 /* Contact section */
@@ -465,4 +508,23 @@ section h2 {
     max-width: 700px;
     margin: 0 0 24px;
     color: #d3e5e2;
+}
+
+@media (max-width: 768px) {
+
+    main > section:not(#hero) {
+        padding: 30px 20px;
+    }
+
+    #hero {
+        padding: 70px 20px;
+    }
+
+    .expertise-card {
+        padding: 20px;
+    }
+
+    .education-item {
+        gap: 12px;
+    }
 }
