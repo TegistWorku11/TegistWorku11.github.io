@@ -101,7 +101,7 @@ nav {
     max-width: none;
     background-color: var(--primary);
     color: white;
-    padding: 80px max(24px, calc((100% - var(--max-width)) / 2 + 24px));
+    padding: 70px max(24px, calc((100% - var(--max-width)) / 2 + 24px));
     text-align: left;
 }
 
